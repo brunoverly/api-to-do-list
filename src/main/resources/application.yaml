@@ -7,9 +7,10 @@ spring:
     password: yH7UFQ47
     driver-class-name: org.postgresql.Driver
 
-jpa:
-  hibernate:
-    ddl-auto: update
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
 
 server:
   error:
