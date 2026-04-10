@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: todolist
+  datasource:
+    url: jdbc:postgresql://localhost:5432/to-do-list
+    username: postgres
+    password: yH7UFQ47
+    driver-class-name: org.postgresql.Driver
+
+jpa:
+  hibernate:
+    ddl-auto: update
+
+server:
+  error:
+    include-binding-errors: never
+    include-stacktrace: never
