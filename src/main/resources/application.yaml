@@ -2,9 +2,9 @@ spring:
   application:
     name: todolist
   datasource:
-    url: jdbc:postgresql://localhost:5432/to-do-list
-    username: postgres
-    password: yH7UFQ47
+    url: "endereço do banco"
+    username: "usuário do banco"
+    password: "senha do banco"
     driver-class-name: org.postgresql.Driver
 
   jpa:
